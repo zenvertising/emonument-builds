@@ -2,6 +2,18 @@
   "channel": "preview",
   "updates": [
     {
+      "groupId": "21873e45-dfba-4dbe-bb16-451280eed844",
+      "createdAt": "2026-12-03T10:39:25.709Z",
+      "runtimeVersion": "0.14.0",
+      "subject": "fix(photos): pull web edits onto photos uploaded from the tablet (#395)",
+      "commit": "63a9fdd92b84496d0dc4e5b6aa025753ba88f860",
+      "isRollBackToEmbedded": false,
+      "updateIds": {
+        "ios": "01a23b7c-d20d-78c4-8249-b3dde6b9371e",
+        "android": "01a23b7c-d20d-7db6-b393-47e87f8d363f"
+      }
+    },
+    {
       "groupId": "e77d0f1d-7277-470b-826c-24bd4e62ec09",
       "createdAt": "2026-11-25T13:23:04.515Z",
       "runtimeVersion": "0.14.0",
