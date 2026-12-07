@@ -2,6 +2,18 @@
   "channel": "preview",
   "updates": [
     {
+      "groupId": "d57adfb0-8521-4412-bc62-bcc0808ea1e8",
+      "createdAt": "2026-12-07T12:53:15.179Z",
+      "runtimeVersion": "0.14.0",
+      "subject": "feat(photos): choose the photo type on the tablet [REQ-B12] (#396)",
+      "commit": "c4ac473af97b8058e2ef32603e040c8705e75670",
+      "isRollBackToEmbedded": false,
+      "updateIds": {
+        "ios": "01a25090-c72b-78ff-958f-3160aab74730",
+        "android": "01a25090-c72b-7a91-9828-7b4aca29fb8c"
+      }
+    },
+    {
       "groupId": "21873e45-dfba-4dbe-bb16-451280eed844",
       "createdAt": "2026-12-03T10:39:25.709Z",
       "runtimeVersion": "0.14.0",
