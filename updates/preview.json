@@ -2,6 +2,18 @@
   "channel": "preview",
   "updates": [
     {
+      "groupId": "a1ff57d4-7cb0-4fda-8167-5a1d19338104",
+      "createdAt": "2026-12-07T18:07:55.871Z",
+      "runtimeVersion": "0.14.0",
+      "subject": "fix(sync): send an empty multi-picklist as null (#401)",
+      "commit": "de53f9adf991c9ab5f6483f7d1d6f4a5b7f6afd9",
+      "isRollBackToEmbedded": false,
+      "updateIds": {
+        "ios": "01a251b0-dfdf-78bb-aaea-6457253e05be",
+        "android": "01a251b0-dfdf-761d-8659-679ddcd7ff28"
+      }
+    },
+    {
       "groupId": "e1f9e7c8-ac66-4864-8246-efe119923da3",
       "createdAt": "2026-12-07T17:16:36.560Z",
       "runtimeVersion": "0.14.0",
