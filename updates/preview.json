@@ -2,6 +2,30 @@
   "channel": "preview",
   "updates": [
     {
+      "groupId": "88512c54-2b01-4e7d-9cd3-0d9136118ac3",
+      "createdAt": "2026-12-07T20:09:19.469Z",
+      "runtimeVersion": "0.14.0",
+      "subject": "fix(links): refresh the link catalogue each time a link drawer opens (#404)",
+      "commit": "1e41dfafc7401ee52125b6f7ba388d432bc82e48",
+      "isRollBackToEmbedded": false,
+      "updateIds": {
+        "ios": "01a25220-036d-7587-a0e8-d991cb5b264f",
+        "android": "01a25220-036d-71e3-bc03-7f65da33570f"
+      }
+    },
+    {
+      "groupId": "273f6685-178d-4443-ab9c-62427d36cd27",
+      "createdAt": "2026-12-07T19:21:51.512Z",
+      "runtimeVersion": "0.14.0",
+      "subject": "fix(form): open a dependent picklist at the section root once its parent is picked (#403)",
+      "commit": "b5d73d7456320f50c50eb778b00ac174291cc833",
+      "isRollBackToEmbedded": false,
+      "updateIds": {
+        "ios": "01a251f4-8e98-7c10-a8ca-db59b3e21ca5",
+        "android": "01a251f4-8e98-777f-afea-32cd3dde88af"
+      }
+    },
+    {
       "groupId": "a0d2ba63-bbbd-4ab9-b6fb-6cc7f3334f03",
       "createdAt": "2026-12-07T18:20:46.460Z",
       "runtimeVersion": "0.14.0",
