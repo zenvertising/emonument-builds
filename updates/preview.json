@@ -2,6 +2,18 @@
   "channel": "preview",
   "updates": [
     {
+      "groupId": "a13f15e4-aa40-4c66-bd69-46de5ef469db",
+      "createdAt": "2026-12-07T21:42:14.481Z",
+      "runtimeVersion": "0.14.0",
+      "subject": "fix(sync): keep the operator's value and show the server's rule when a field breaks it (#405)",
+      "commit": "ca255439ce53ff5f65dda09085f43145e5de22fb",
+      "isRollBackToEmbedded": false,
+      "updateIds": {
+        "ios": "01a25275-14d1-7d32-9187-a04b0b182c68",
+        "android": "01a25275-14d1-7146-988f-2c4ebeb6e904"
+      }
+    },
+    {
       "groupId": "fda15cb8-c3a5-4452-8e95-f0f8dc4d4893",
       "createdAt": "2026-12-07T21:01:11.672Z",
       "runtimeVersion": "0.14.0",
