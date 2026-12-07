@@ -2,6 +2,18 @@
   "channel": "preview",
   "updates": [
     {
+      "groupId": "574c482c-b1d9-4ab5-b4a1-0d8b4815827a",
+      "createdAt": "2026-12-07T21:57:02.622Z",
+      "runtimeVersion": "0.14.0",
+      "subject": "fix(settings): show a dash for an empty runtime or channel (#407)",
+      "commit": "190abbfc7ac387c3e3934226f05befbb2002f4c7",
+      "isRollBackToEmbedded": false,
+      "updateIds": {
+        "ios": "01a25282-a21e-7714-bb4f-6ef41a90bf79",
+        "android": "01a25282-a21e-7fe0-89c8-d63974acd32d"
+      }
+    },
+    {
       "groupId": "a13f15e4-aa40-4c66-bd69-46de5ef469db",
       "createdAt": "2026-12-07T21:42:14.481Z",
       "runtimeVersion": "0.14.0",
