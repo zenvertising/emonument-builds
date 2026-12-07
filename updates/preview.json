@@ -2,6 +2,18 @@
   "channel": "preview",
   "updates": [
     {
+      "groupId": "e1f9e7c8-ac66-4864-8246-efe119923da3",
+      "createdAt": "2026-12-07T17:16:36.560Z",
+      "runtimeVersion": "0.14.0",
+      "subject": "fix(form): show the UAT category in the item title as soon as the sheet is picked (#400)",
+      "commit": "dc09f9ba022536ac80f6f5f1bd67551e719e1b4c",
+      "isRollBackToEmbedded": false,
+      "updateIds": {
+        "ios": "01a25181-e350-7a6a-8b83-5af7a0f1ecc3",
+        "android": "01a25181-e350-78be-8e5a-fff0dfc48a72"
+      }
+    },
+    {
       "groupId": "5155f7d7-e311-4df9-916a-6912c160b4ca",
       "createdAt": "2026-12-07T17:04:07.884Z",
       "runtimeVersion": "0.14.0",
