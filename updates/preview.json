@@ -2,6 +2,18 @@
   "channel": "preview",
   "updates": [
     {
+      "groupId": "a2ec4a52-2c98-4903-b247-4b00a072e3c1",
+      "createdAt": "2026-12-07T14:20:46.853Z",
+      "runtimeVersion": "0.14.0",
+      "subject": "fix(form): find a dependent picklist's parent in a sibling subsection (#397)",
+      "commit": "661ab273e6fb6e9bff697df883d45e01c0318e52",
+      "isRollBackToEmbedded": false,
+      "updateIds": {
+        "ios": "01a250e0-e985-75b1-98d0-3f9ba856353a",
+        "android": "01a250e0-e985-7927-b8e2-c835a9315821"
+      }
+    },
+    {
       "groupId": "d57adfb0-8521-4412-bc62-bcc0808ea1e8",
       "createdAt": "2026-12-07T12:53:15.179Z",
       "runtimeVersion": "0.14.0",
