@@ -2,6 +2,18 @@
   "channel": "preview",
   "updates": [
     {
+      "groupId": "c0f5eda0-9893-458d-baac-612c36903cea",
+      "createdAt": "2026-12-07T14:55:08.517Z",
+      "runtimeVersion": "0.14.0",
+      "subject": "fix(form): show UAT Categorie and Cod Siruta as soon as the UAT sheet is picked (#398)",
+      "commit": "59724213752429c8c79f04441fb091b9133f4940",
+      "isRollBackToEmbedded": false,
+      "updateIds": {
+        "ios": "01a25100-5ee5-7ea6-b2d2-3725fd540983",
+        "android": "01a25100-5ee5-74ce-a81b-1fea7be19dd7"
+      }
+    },
+    {
       "groupId": "a2ec4a52-2c98-4903-b247-4b00a072e3c1",
       "createdAt": "2026-12-07T14:20:46.853Z",
       "runtimeVersion": "0.14.0",
