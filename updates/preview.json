@@ -2,6 +2,18 @@
   "channel": "preview",
   "updates": [
     {
+      "groupId": "5155f7d7-e311-4df9-916a-6912c160b4ca",
+      "createdAt": "2026-12-07T17:04:07.884Z",
+      "runtimeVersion": "0.14.0",
+      "subject": "fix(form): stop adding or cloning items past a repeater's max_items (#399)",
+      "commit": "ee4e8021f82b91c0c0d77fdbb3d333d134f0deba",
+      "isRollBackToEmbedded": false,
+      "updateIds": {
+        "ios": "01a25176-76cc-735d-be8a-757c9d75b392",
+        "android": "01a25176-76cc-7ded-b498-5edd1e680a40"
+      }
+    },
+    {
       "groupId": "c0f5eda0-9893-458d-baac-612c36903cea",
       "createdAt": "2026-12-07T14:55:08.517Z",
       "runtimeVersion": "0.14.0",
