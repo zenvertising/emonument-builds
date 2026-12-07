@@ -2,6 +2,18 @@
   "channel": "preview",
   "updates": [
     {
+      "groupId": "25a03dc4-e0fd-4048-9c8c-2030b6e46cfa",
+      "createdAt": "2026-12-07T20:50:38.506Z",
+      "runtimeVersion": "0.14.0",
+      "subject": "fix(form): clear a field error once a save finds the value fixed (#406)",
+      "commit": "52fd77b0fb3a6ebb8cca5b593d54d29f17d2b6d3",
+      "isRollBackToEmbedded": false,
+      "updateIds": {
+        "ios": "01a25245-d72a-74d8-8f6c-916aed6c0fad",
+        "android": "01a25245-d72a-7749-aec6-ec408478e466"
+      }
+    },
+    {
       "groupId": "88512c54-2b01-4e7d-9cd3-0d9136118ac3",
       "createdAt": "2026-12-07T20:09:19.469Z",
       "runtimeVersion": "0.14.0",
