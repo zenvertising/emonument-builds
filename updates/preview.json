@@ -2,6 +2,18 @@
   "channel": "preview",
   "updates": [
     {
+      "groupId": "b6d5d1b6-0abf-4ee2-afd3-3bf437729f7c",
+      "createdAt": "2026-12-08T22:43:37.739Z",
+      "runtimeVersion": "0.14.0",
+      "subject": "feat(links): create a sheet from a link field that holds several sheets [REQ-B11] (#410)",
+      "commit": "cfdfb49546b798d58137c843be811f5001a2ddf5",
+      "isRollBackToEmbedded": false,
+      "updateIds": {
+        "ios": "01a257d3-a48b-7cdb-9179-fd2b180efcae",
+        "android": "01a257d3-a48b-7cd9-ac04-9c70f773b726"
+      }
+    },
+    {
       "groupId": "4f911d3f-8f1c-4f46-9897-1c01a1fbf532",
       "createdAt": "2026-12-08T22:31:05.301Z",
       "runtimeVersion": "0.14.0",
