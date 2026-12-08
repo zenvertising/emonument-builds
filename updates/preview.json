@@ -2,6 +2,18 @@
   "channel": "preview",
   "updates": [
     {
+      "groupId": "4f911d3f-8f1c-4f46-9897-1c01a1fbf532",
+      "createdAt": "2026-12-08T22:31:05.301Z",
+      "runtimeVersion": "0.14.0",
+      "subject": "feat(sync): push new sheets inside a link field with several sheets [REQ-B11] (#409)",
+      "commit": "4706a649c2a77038946f09085cf458eacd8b947e",
+      "isRollBackToEmbedded": false,
+      "updateIds": {
+        "ios": "01a257c8-2955-772c-8035-10d8ff2a2586",
+        "android": "01a257c8-2955-7c1c-a187-dff1c845e561"
+      }
+    },
+    {
       "groupId": "17d97b1c-0d68-45ae-8c42-0de2ab22e673",
       "createdAt": "2026-12-08T19:28:30.218Z",
       "runtimeVersion": "0.14.0",
