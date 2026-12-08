@@ -2,6 +2,18 @@
   "channel": "preview",
   "updates": [
     {
+      "groupId": "17d97b1c-0d68-45ae-8c42-0de2ab22e673",
+      "createdAt": "2026-12-08T19:28:30.218Z",
+      "runtimeVersion": "0.14.0",
+      "subject": "feat(links): create a Persoană or Organizație from a link that takes both (#408)",
+      "commit": "2948899346d3972541f8dc2c4ff42b8927128433",
+      "isRollBackToEmbedded": false,
+      "updateIds": {
+        "ios": "01a25721-000a-7dff-b991-a61ac61c6823",
+        "android": "01a25721-000a-7220-9af4-b49428356895"
+      }
+    },
+    {
       "groupId": "574c482c-b1d9-4ab5-b4a1-0d8b4815827a",
       "createdAt": "2026-12-07T21:57:02.622Z",
       "runtimeVersion": "0.14.0",
