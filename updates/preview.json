@@ -2,6 +2,18 @@
   "channel": "preview",
   "updates": [
     {
+      "groupId": "3c443957-124d-496e-9d78-df115a8b6e68",
+      "createdAt": "2026-12-09T12:02:43.566Z",
+      "runtimeVersion": "0.14.0",
+      "subject": "fix(sync): show a broken server rule under the field or repeater it names (#416)",
+      "commit": "26ea2d2a48d6479eea09e581a53776b23ff39cd6",
+      "isRollBackToEmbedded": false,
+      "updateIds": {
+        "ios": "01a25aaf-3cee-74c2-a94d-b5aff266d067",
+        "android": "01a25aaf-3cee-7c3d-a24c-5c74d7d88bf6"
+      }
+    },
+    {
       "groupId": "520e2af1-5413-4a17-aa44-95fdb1e18712",
       "createdAt": "2026-12-09T08:26:07.389Z",
       "runtimeVersion": "0.14.0",
