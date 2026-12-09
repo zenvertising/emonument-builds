@@ -2,6 +2,18 @@
   "channel": "preview",
   "updates": [
     {
+      "groupId": "f81f7baf-97ee-4c89-96b5-79c50f7eef77",
+      "createdAt": "2026-12-09T07:26:21.839Z",
+      "runtimeVersion": "0.14.0",
+      "subject": "feat(links): send a new UAT sheet from a link field and keep the catalogues in step [REQ-B11] (#412)",
+      "commit": "3f711cbeef3a8c8aadd66ad73c808f70a76876de",
+      "isRollBackToEmbedded": false,
+      "updateIds": {
+        "ios": "01a259b2-388f-789a-9900-58c468e5d5f6",
+        "android": "01a259b2-388f-7440-9763-1e335e2d05f4"
+      }
+    },
+    {
       "groupId": "b6d5d1b6-0abf-4ee2-afd3-3bf437729f7c",
       "createdAt": "2026-12-08T22:43:37.739Z",
       "runtimeVersion": "0.14.0",
