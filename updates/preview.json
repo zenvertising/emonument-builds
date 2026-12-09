@@ -2,6 +2,18 @@
   "channel": "preview",
   "updates": [
     {
+      "groupId": "6909bbec-8431-4de4-87a1-072df9f5c8e2",
+      "createdAt": "2026-12-09T22:14:11.662Z",
+      "runtimeVersion": "0.14.0",
+      "subject": "fix(links): mark each new sheet chip „nouă, netrimisă” in a multiple link (#420)",
+      "commit": "11400f5dbd11d13f967d26f4d1b4751350cbcea3",
+      "isRollBackToEmbedded": false,
+      "updateIds": {
+        "ios": "01a25cdf-0dce-77b6-addc-4cddebc27228",
+        "android": "01a25cdf-0dce-7db9-b99c-dfa7256a5dcf"
+      }
+    },
+    {
       "groupId": "91ec497a-fb5e-4432-8081-95c51054a85c",
       "createdAt": "2026-12-09T22:03:12.000Z",
       "runtimeVersion": "0.14.0",
