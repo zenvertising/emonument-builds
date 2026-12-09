@@ -2,6 +2,18 @@
   "channel": "preview",
   "updates": [
     {
+      "groupId": "520e2af1-5413-4a17-aa44-95fdb1e18712",
+      "createdAt": "2026-12-09T08:26:07.389Z",
+      "runtimeVersion": "0.14.0",
+      "subject": "fix(links): space short-form fields like the main form (#415)",
+      "commit": "425450fccabf8c14218a1df28657fbc2acd6918e",
+      "isRollBackToEmbedded": false,
+      "updateIds": {
+        "ios": "01a259e8-ee9d-7eb0-82be-3fb1dc74f9bc",
+        "android": "01a259e8-ee9d-7dab-8190-6a9c71641cb7"
+      }
+    },
+    {
       "groupId": "efbed144-d4d5-4f6e-bad9-9cc96cce80ea",
       "createdAt": "2026-12-09T07:43:36.788Z",
       "runtimeVersion": "0.14.0",
