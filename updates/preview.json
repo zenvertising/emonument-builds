@@ -2,6 +2,18 @@
   "channel": "preview",
   "updates": [
     {
+      "groupId": "7b9e4f87-058b-4d1b-9758-3e289e6bf42d",
+      "createdAt": "2026-12-09T19:12:38.016Z",
+      "runtimeVersion": "0.14.0",
+      "subject": "fix(sync): show return reasons and the last return offline (#418)",
+      "commit": "b6264fc8de1610c6db7e9b52163e0079d64625e4",
+      "isRollBackToEmbedded": false,
+      "updateIds": {
+        "ios": "01a25c38-d480-7051-b032-acc098968069",
+        "android": "01a25c38-d480-704a-bad3-7047b49243b6"
+      }
+    },
+    {
       "groupId": "2852005a-723d-49d9-b66b-32c37522b25a",
       "createdAt": "2026-12-09T18:36:54.153Z",
       "runtimeVersion": "0.14.0",
