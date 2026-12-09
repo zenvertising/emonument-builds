@@ -2,6 +2,18 @@
   "channel": "preview",
   "updates": [
     {
+      "groupId": "efbed144-d4d5-4f6e-bad9-9cc96cce80ea",
+      "createdAt": "2026-12-09T07:43:36.788Z",
+      "runtimeVersion": "0.14.0",
+      "subject": "feat(links): create a UAT sheet from a link field, with its level and parent unit [REQ-B11] (#413)",
+      "commit": "57ec231144fe250a5e35b2e8a6ee1083d1a3945d",
+      "isRollBackToEmbedded": false,
+      "updateIds": {
+        "ios": "01a259c2-0354-7b30-acdb-3b942b9f11ff",
+        "android": "01a259c2-0354-7edb-bf09-fd5493e9f444"
+      }
+    },
+    {
       "groupId": "f81f7baf-97ee-4c89-96b5-79c50f7eef77",
       "createdAt": "2026-12-09T07:26:21.839Z",
       "runtimeVersion": "0.14.0",
