@@ -2,6 +2,18 @@
   "channel": "preview",
   "updates": [
     {
+      "groupId": "91ec497a-fb5e-4432-8081-95c51054a85c",
+      "createdAt": "2026-12-09T22:03:12.000Z",
+      "runtimeVersion": "0.14.0",
+      "subject": "fix(links): back key in the short form goes back to the list and asks before dropping input (#419)",
+      "commit": "591e8b00955879da9368edf6d219a077764dc0cd",
+      "isRollBackToEmbedded": false,
+      "updateIds": {
+        "ios": "01a25cd4-fd00-780c-b067-ce9c94a8540c",
+        "android": "01a25cd4-fd00-78a7-9d5c-f0c7b5fe5a26"
+      }
+    },
+    {
       "groupId": "7b9e4f87-058b-4d1b-9758-3e289e6bf42d",
       "createdAt": "2026-12-09T19:12:38.016Z",
       "runtimeVersion": "0.14.0",
