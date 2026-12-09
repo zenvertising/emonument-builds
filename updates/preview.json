@@ -2,6 +2,18 @@
   "channel": "preview",
   "updates": [
     {
+      "groupId": "2852005a-723d-49d9-b66b-32c37522b25a",
+      "createdAt": "2026-12-09T18:36:54.153Z",
+      "runtimeVersion": "0.14.0",
+      "subject": "feat(photos): choose the photo's element (repeater row) on the tablet (#417)",
+      "commit": "587d0441ac07febf935415a45053e0c4a1673f2a",
+      "isRollBackToEmbedded": false,
+      "updateIds": {
+        "ios": "01a25c18-1e09-7496-b6f9-37a6644c4a87",
+        "android": "01a25c18-1e09-7b60-bffc-a98ab8fc0d70"
+      }
+    },
+    {
       "groupId": "3c443957-124d-496e-9d78-df115a8b6e68",
       "createdAt": "2026-12-09T12:02:43.566Z",
       "runtimeVersion": "0.14.0",
