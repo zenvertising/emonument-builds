@@ -2,6 +2,18 @@
   "channel": "preview",
   "updates": [
     {
+      "groupId": "9a3388ec-2023-492b-87eb-fe517a8e5a63",
+      "createdAt": "2026-12-10T13:51:54.965Z",
+      "runtimeVersion": "0.15.0",
+      "subject": "chore: generate ios/ and android/ with prebuild (CNG), runtime 0.15.0 (#422)",
+      "commit": "bed366dd8f793e661a61f55bcdddbbbf57cfe9ca",
+      "isRollBackToEmbedded": false,
+      "updateIds": {
+        "ios": "01a26039-9055-7faa-9cb2-39aa6f65d122",
+        "android": "01a26039-9055-7957-9f79-cb61fc01cba7"
+      }
+    },
+    {
       "groupId": "f74a74d5-ff0f-4ee2-aec5-4323f8b08ca7",
       "createdAt": "2026-12-10T13:12:25.271Z",
       "runtimeVersion": "0.14.0",
