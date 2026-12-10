@@ -5,6 +5,10 @@
       "runtimeVersion": "0.15.0",
       "firstBuildAt": "2026-12-10T17:43:08.678Z",
       "platforms": {
+        "android": {
+          "firstBuildAt": "2026-12-10T18:59:13.615Z",
+          "latestBuildAt": "2026-12-10T18:59:13.615Z"
+        },
         "ios": {
           "firstBuildAt": "2026-12-10T17:43:08.678Z",
           "latestBuildAt": "2026-12-10T17:43:08.678Z"

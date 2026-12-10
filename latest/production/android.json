@@ -1,14 +1,14 @@
 {
-  "buildId": "897e430f-f684-414d-a1ab-40a4f4bc1c4c",
+  "buildId": "3f62355d-15f9-4d82-af55-2b5ac390e00b",
   "platform": "android",
   "profile": "production",
   "appVersion": "2.1.0",
-  "buildNumber": "15",
-  "runtimeVersion": "0.14.0",
-  "commit": "b9e3fbe1b7f938d62c7ac60c75435d8ef632b972",
-  "completedAt": "2026-11-18T18:29:52.903Z",
-  "mirroredAt": "2026-11-18T18:30:42.066Z",
-  "url": "https://github.com/zenvertising/emonument-builds/releases/download/production-android-897e430f-f684-414d-a1ab-40a4f4bc1c4c/heritas-production-15.apk",
+  "buildNumber": "16",
+  "runtimeVersion": "0.15.0",
+  "commit": "eed74a8364d4f23d11d3013d766b327f046a4299",
+  "completedAt": "2026-12-10T18:59:13.615Z",
+  "mirroredAt": "2026-12-10T18:59:57.627Z",
+  "url": "https://github.com/zenvertising/emonument-builds/releases/download/production-android-3f62355d-15f9-4d82-af55-2b5ac390e00b/heritas-production-16.apk",
   "manifestUrl": null,
-  "installUrl": "https://github.com/zenvertising/emonument-builds/releases/download/production-android-897e430f-f684-414d-a1ab-40a4f4bc1c4c/heritas-production-15.apk"
+  "installUrl": "https://github.com/zenvertising/emonument-builds/releases/download/production-android-3f62355d-15f9-4d82-af55-2b5ac390e00b/heritas-production-16.apk"
 }
