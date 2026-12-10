@@ -2,6 +2,18 @@
   "channel": "preview",
   "updates": [
     {
+      "groupId": "d43e7b53-2aaa-44b0-9c19-8d413d5412ec",
+      "createdAt": "2026-12-10T14:10:06.283Z",
+      "runtimeVersion": "0.15.0",
+      "subject": "fix(ios): Romanian permission texts, drop unused prompts (#423)",
+      "commit": "deb9482f5b8ee3ba72df077c0376f9670d8a4fe4",
+      "isRollBackToEmbedded": false,
+      "updateIds": {
+        "ios": "01a2604a-374b-7256-9bb1-cf0bab22aa48",
+        "android": "01a2604a-374b-7726-a146-5f0ce448b082"
+      }
+    },
+    {
       "groupId": "9a3388ec-2023-492b-87eb-fe517a8e5a63",
       "createdAt": "2026-12-10T13:51:54.965Z",
       "runtimeVersion": "0.15.0",
