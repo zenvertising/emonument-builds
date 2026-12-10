@@ -1,14 +1,14 @@
 {
-  "buildId": "7b52f2fd-e939-4646-84e5-135cea0ac8f6",
+  "buildId": "4616737c-6c82-40d6-b2f4-f0e4212b585f",
   "platform": "ios",
   "profile": "preview",
   "appVersion": "2.1.0",
   "buildNumber": "24",
-  "runtimeVersion": "0.14.0",
-  "commit": "ce3563b831a1744d18ff1b423a29cb1493cad860",
-  "completedAt": "2026-11-18T19:40:06.580Z",
-  "mirroredAt": "2026-11-18T19:40:45.499Z",
-  "url": "https://github.com/zenvertising/emonument-builds/releases/download/preview-ios-7b52f2fd-e939-4646-84e5-135cea0ac8f6/heritas-preview-24.ipa",
-  "manifestUrl": "https://zenvertising.github.io/emonument-builds/manifests/preview/7b52f2fd-e939-4646-84e5-135cea0ac8f6.plist",
-  "installUrl": "itms-services://?action=download-manifest&url=https%3A%2F%2Fzenvertising.github.io%2Femonument-builds%2Fmanifests%2Fpreview%2F7b52f2fd-e939-4646-84e5-135cea0ac8f6.plist"
+  "runtimeVersion": "0.15.0",
+  "commit": "deb9482f5b8ee3ba72df077c0376f9670d8a4fe4",
+  "completedAt": "2026-12-10T14:31:57.464Z",
+  "mirroredAt": "2026-12-10T14:32:35.047Z",
+  "url": "https://github.com/zenvertising/emonument-builds/releases/download/preview-ios-4616737c-6c82-40d6-b2f4-f0e4212b585f/heritas-preview-24.ipa",
+  "manifestUrl": "https://zenvertising.github.io/emonument-builds/manifests/preview/4616737c-6c82-40d6-b2f4-f0e4212b585f.plist",
+  "installUrl": "itms-services://?action=download-manifest&url=https%3A%2F%2Fzenvertising.github.io%2Femonument-builds%2Fmanifests%2Fpreview%2F4616737c-6c82-40d6-b2f4-f0e4212b585f.plist"
 }
