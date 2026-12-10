@@ -8,6 +8,10 @@
         "ios": {
           "firstBuildAt": "2026-12-10T14:31:57.464Z",
           "latestBuildAt": "2026-12-10T14:31:57.464Z"
+        },
+        "android": {
+          "firstBuildAt": "2026-12-10T15:20:19.995Z",
+          "latestBuildAt": "2026-12-10T15:20:19.995Z"
         }
       }
     },
