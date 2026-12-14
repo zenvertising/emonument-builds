@@ -2,6 +2,18 @@
   "channel": "preview",
   "updates": [
     {
+      "groupId": "c82e98ac-f3af-4c02-9826-17c9718bf487",
+      "createdAt": "2026-12-14T16:45:25.181Z",
+      "runtimeVersion": "0.15.0",
+      "subject": "fix(autofill): fill LMI auto-fill fields live on the device (#425)",
+      "commit": "fc738ec2f8d6113de0238af7aba9e5748d932581",
+      "isRollBackToEmbedded": false,
+      "updateIds": {
+        "ios": "01a27571-d93d-7bd2-92a0-28f5916be3a1",
+        "android": "01a27571-d93d-742a-947c-f709862cc8dd"
+      }
+    },
+    {
       "groupId": "c47ebd22-9d4f-44b9-95c8-f275bbc364a6",
       "createdAt": "2026-12-10T19:29:19.540Z",
       "runtimeVersion": "0.15.0",
