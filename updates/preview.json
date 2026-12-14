@@ -2,6 +2,18 @@
   "channel": "preview",
   "updates": [
     {
+      "groupId": "e91ace8d-25bb-4af7-b5f7-d7a9d2ac83dc",
+      "createdAt": "2026-12-14T20:39:10.309Z",
+      "runtimeVersion": "0.15.0",
+      "subject": "fix(autofill): show values copied from a Documentare sheet live (#426)",
+      "commit": "ccbce4aad496063e77be5e9590fa2b4380de6b1a",
+      "isRollBackToEmbedded": false,
+      "updateIds": {
+        "ios": "01a27647-dae5-7ca7-ac57-8b8ca9be5e9c",
+        "android": "01a27647-dae5-709c-b536-524eea7a3927"
+      }
+    },
+    {
       "groupId": "c82e98ac-f3af-4c02-9826-17c9718bf487",
       "createdAt": "2026-12-14T16:45:25.181Z",
       "runtimeVersion": "0.15.0",
