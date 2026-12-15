@@ -2,6 +2,18 @@
   "channel": "preview",
   "updates": [
     {
+      "groupId": "6b79490f-afe3-40e1-bae2-8a592e6d2a66",
+      "createdAt": "2026-12-15T10:51:04.086Z",
+      "runtimeVersion": "0.15.0",
+      "subject": "fix: Documentare validity date in the future, and clearer discard dialogs (#427)",
+      "commit": "a47457224ede58e8a98ed7eb9ce9db8dfbacc898",
+      "isRollBackToEmbedded": false,
+      "updateIds": {
+        "ios": "01a27953-ca16-797c-999a-3546807f049f",
+        "android": "01a27953-ca16-7b06-89d9-a242a89a6598"
+      }
+    },
+    {
       "groupId": "e91ace8d-25bb-4af7-b5f7-d7a9d2ac83dc",
       "createdAt": "2026-12-14T20:39:10.309Z",
       "runtimeVersion": "0.15.0",
