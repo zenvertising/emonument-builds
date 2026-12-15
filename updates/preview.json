@@ -2,6 +2,18 @@
   "channel": "preview",
   "updates": [
     {
+      "groupId": "238d6393-2c79-4b80-a86d-219eed357118",
+      "createdAt": "2026-12-15T16:32:54.346Z",
+      "runtimeVersion": "0.15.0",
+      "subject": "fix(ui): long link chips stay inside the field, map discard button is red (#429)",
+      "commit": "99920dbd779ceb36b4f7450745b0f692a5404a6f",
+      "isRollBackToEmbedded": false,
+      "updateIds": {
+        "ios": "01a27a8c-c04a-780a-8c7b-270026d3707e",
+        "android": "01a27a8c-c04a-7f47-a03d-49bdc87125ff"
+      }
+    },
+    {
       "groupId": "6b79490f-afe3-40e1-bae2-8a592e6d2a66",
       "createdAt": "2026-12-15T10:51:04.086Z",
       "runtimeVersion": "0.15.0",
