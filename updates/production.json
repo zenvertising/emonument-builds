@@ -2,6 +2,19 @@
   "channel": "production",
   "updates": [
     {
+      "groupId": "a50ffe20-4875-4c22-9e25-9aad9563f7f6",
+      "createdAt": "2026-12-15T18:17:31.519Z",
+      "runtimeVersion": "0.15.0",
+      "tag": "v2.0.10",
+      "subject": "fix(photos): keep photo details saved while the upload is in flight (#428)",
+      "commit": "2de131ed446a5ade5e77ae0837c7fe70537f3dae",
+      "isRollBackToEmbedded": false,
+      "updateIds": {
+        "ios": "01a27aec-887f-75ba-803f-98d28ae2b53d",
+        "android": "01a27aec-887f-7c3a-85d2-b50395f87ad2"
+      }
+    },
+    {
       "groupId": "5e586766-8a78-4409-bc4e-b538c35761b5",
       "createdAt": "2026-12-10T17:25:04.975Z",
       "runtimeVersion": "0.15.0",
