@@ -2,6 +2,18 @@
   "channel": "preview",
   "updates": [
     {
+      "groupId": "fe1b196b-ee97-4376-947f-aa1374155521",
+      "createdAt": "2026-12-15T18:41:52.767Z",
+      "runtimeVersion": "0.15.0",
+      "subject": "Merge pull request #431 from zenvertising/main",
+      "commit": "5b64126073ac28b557a1ad1be7ad1711abd428a9",
+      "isRollBackToEmbedded": false,
+      "updateIds": {
+        "ios": "01a27b02-d47f-77c5-9ebf-1649942d2f06",
+        "android": "01a27b02-d47f-7c72-abe1-7c547c78c64c"
+      }
+    },
+    {
       "groupId": "238d6393-2c79-4b80-a86d-219eed357118",
       "createdAt": "2026-12-15T16:32:54.346Z",
       "runtimeVersion": "0.15.0",
