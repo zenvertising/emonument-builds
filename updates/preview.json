@@ -2,6 +2,18 @@
   "channel": "preview",
   "updates": [
     {
+      "groupId": "5b9f172f-df1a-42ca-a84b-196c7628d922",
+      "createdAt": "2026-12-16T16:07:53.948Z",
+      "runtimeVersion": "0.15.0",
+      "subject": "Merge pull request #436 from zenvertising/merge/main-into-develop",
+      "commit": "0cc0bfd8a73433e9977ca8728d697ba545032e75",
+      "isRollBackToEmbedded": false,
+      "updateIds": {
+        "ios": "01a27f9c-375c-7001-9dd9-70c7308aa441",
+        "android": "01a27f9c-375c-7865-8aca-430d00d4449a"
+      }
+    },
+    {
       "groupId": "b437ce35-cd38-41eb-8f71-2835f0e7be61",
       "createdAt": "2026-12-15T18:55:29.892Z",
       "runtimeVersion": "0.15.0",
