@@ -2,6 +2,18 @@
   "channel": "preview",
   "updates": [
     {
+      "groupId": "d90653c1-6f31-46fc-8cab-298710a855df",
+      "createdAt": "2026-12-16T17:03:34.528Z",
+      "runtimeVersion": "0.15.0",
+      "subject": "fix(sheet-link): edit a new sheet inside a multiple link field (#437)",
+      "commit": "364fa9e13e609611a539b24bb6f0fcc0fe35484b",
+      "isRollBackToEmbedded": false,
+      "updateIds": {
+        "ios": "01a27fcf-3080-7311-86eb-e07cb1eeac47",
+        "android": "01a27fcf-3080-7aa9-b7ee-b58cfcaabc15"
+      }
+    },
+    {
       "groupId": "5b9f172f-df1a-42ca-a84b-196c7628d922",
       "createdAt": "2026-12-16T16:07:53.948Z",
       "runtimeVersion": "0.15.0",
