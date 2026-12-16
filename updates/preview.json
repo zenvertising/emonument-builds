@@ -2,6 +2,18 @@
   "channel": "preview",
   "updates": [
     {
+      "groupId": "286f3c35-6f5c-4828-80d8-d6aec17e41f1",
+      "createdAt": "2026-12-16T18:19:07.549Z",
+      "runtimeVersion": "0.15.0",
+      "subject": "fix(sheet-link): show linked titles once the catalogue arrives after login (#438)",
+      "commit": "484482a02b8bf91fd1fbcb8f41a5700dc97c5c9f",
+      "isRollBackToEmbedded": false,
+      "updateIds": {
+        "ios": "01a28014-5b9d-7849-bb7d-28aa5d03b73f",
+        "android": "01a28014-5b9d-79c6-8b35-15e21be21210"
+      }
+    },
+    {
       "groupId": "d90653c1-6f31-46fc-8cab-298710a855df",
       "createdAt": "2026-12-16T17:03:34.528Z",
       "runtimeVersion": "0.15.0",
