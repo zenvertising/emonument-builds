@@ -2,6 +2,19 @@
   "channel": "production",
   "updates": [
     {
+      "groupId": "b7df4cd4-6b6b-4c77-a4dd-d11690178531",
+      "createdAt": "2026-12-16T13:14:07.280Z",
+      "runtimeVersion": "0.15.0",
+      "tag": "v2.0.11",
+      "subject": "fix(photos): upload photos through the app's API client, so slow links finish (#430) (#433)",
+      "commit": "adfc96bf374e6d0e1412eab9d928ac6d3c8dd2f0",
+      "isRollBackToEmbedded": false,
+      "updateIds": {
+        "ios": "01a27efd-1e30-7989-9c96-92e75107aa91",
+        "android": "01a27efd-1e30-74f7-869d-bea305918555"
+      }
+    },
+    {
       "groupId": "a50ffe20-4875-4c22-9e25-9aad9563f7f6",
       "createdAt": "2026-12-15T18:17:31.519Z",
       "runtimeVersion": "0.15.0",
