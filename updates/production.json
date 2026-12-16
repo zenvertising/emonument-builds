@@ -2,6 +2,19 @@
   "channel": "production",
   "updates": [
     {
+      "groupId": "60c011e1-722f-4d5f-940a-89b5d0d65b73",
+      "createdAt": "2026-12-16T15:49:06.463Z",
+      "runtimeVersion": "0.15.0",
+      "tag": "v2.0.12",
+      "subject": "fix(api): send PATCH and DELETE as POST with _method (#434)",
+      "commit": "d11da81d22f7fc6af87a86ea6fcb6fa7cfb021d0",
+      "isRollBackToEmbedded": false,
+      "updateIds": {
+        "ios": "01a27f8b-031f-7159-a644-195f9c81c4ac",
+        "android": "01a27f8b-031f-7a9d-82c9-c59de952c86c"
+      }
+    },
+    {
       "groupId": "b7df4cd4-6b6b-4c77-a4dd-d11690178531",
       "createdAt": "2026-12-16T13:14:07.280Z",
       "runtimeVersion": "0.15.0",
